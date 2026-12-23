@@ -1,4 +1,4 @@
-### Hi, I'm Fulin Zhao
+<p><img src="./assets/hero-banner.svg" width="100%" alt="Fulin Zhao — Researcher & Software Engineer" /></p>
 
 M.S. candidate · Researcher & Software Engineer working on **LLM Agents**, **Agent Security**, and **Reinforcement Learning**. Currently exploring how to be a better **Agent Orchestrator** — cycling and photography off-screen.
 
