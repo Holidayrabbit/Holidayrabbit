@@ -2648,9 +2648,8 @@
 <circle class="c0 o20" cx="1044.7" cy="184.8" r="0.7"/>
     </g>
     <rect width="1200" height="260" fill="url(#textFade)"/>
-    <text class="eyebrow" x="48" y="96">M.S. CANDIDATE · RESEARCHER &amp; ENGINEER</text>
-    <text class="title" x="48" y="146">Fulin Zhao</text>
-    <text class="subtitle" x="48" y="176">LLM Agents · Agent Security · Reinforcement Learning</text>
+    <text class="title" x="48" y="128">Fulin Zhao</text>
+    <text class="subtitle" x="48" y="158">LLM Agents · Agent Security · Reinforcement Learning</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="259" rx="14" ry="14" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
 </svg>
